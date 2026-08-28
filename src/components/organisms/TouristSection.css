@@ -1,0 +1,27 @@
+.tourist {
+  background: var(--color-deep);
+  color: var(--color-sand-light);
+}
+
+.tourist .eyebrow {
+  color: var(--color-gold);
+}
+
+.tourist__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+  margin-top: var(--space-7);
+}
+
+@media (min-width: 640px) {
+  .tourist__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .tourist__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}

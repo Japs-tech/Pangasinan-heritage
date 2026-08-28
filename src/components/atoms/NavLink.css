@@ -1,0 +1,42 @@
+.nav-link {
+  position: relative;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  padding-block: var(--space-2);
+  transition: color var(--dur-fast) var(--ease-out);
+}
+
+.nav-link--light {
+  color: var(--color-sand-light);
+}
+
+.nav-link--dark {
+  color: var(--color-ink);
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: 0;
+  height: 1.5px;
+  background: currentColor;
+  transition: right var(--dur-fast) var(--ease-out);
+}
+
+.nav-link:hover::after,
+.nav-link:focus-visible::after {
+  right: 0;
+}
+
+.nav-link--light:hover,
+.nav-link--light:focus-visible {
+  color: var(--color-gold);
+}
+
+.nav-link--dark:hover,
+.nav-link--dark:focus-visible {
+  color: var(--color-lagoon);
+}
